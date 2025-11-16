@@ -1,24 +1,26 @@
-# README
+# Ruby LLM
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+A Rails 8 application for chat interactions with LLMs. Integrates with multiple LLM providers and supports real-time streaming responses.
 
-Things you may want to cover:
+## Installation
 
-* Ruby version
+1. Clone the repository
+2. Copy environment file:
+   ```bash
+   cp .env.example .env
+   ```
+3. Install dependencies and setup database:
+   ```bash
+   bin/setup
+   ```
 
-* System dependencies
+## Running
 
-* Configuration
+Start the development server:
+```bash
+bin/dev
+```
 
-* Database creation
+The app will be available at `http://localhost:3000`
 
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+![alt text](image.png)
